@@ -11,7 +11,7 @@
             margin: 0;
             box-sizing: border-box ;
         }
-        @media (max-width: 768px) {
+        
         nav{
             display: flex;
             justify-content: space-between;
@@ -176,6 +176,38 @@
     font-size: 13px;
     color: orangered;
 }
+         @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+                padding: 20px;
+            }
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+            .left, .right {
+                width: 100%;
+            }
+            .products-grid {
+                grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+                padding: 20px;
+            }
+            .feature-parent {
+                flex-direction: column;
+                align-items: center;
+            }
+            .feature-card {
+                width: 100%;
+            }
+            .contact-int-btn {
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+            }
+            .contact-int-btn button {
+                margin-left: 0;
+            }
         }
 
 
